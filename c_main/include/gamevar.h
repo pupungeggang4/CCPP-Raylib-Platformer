@@ -35,4 +35,6 @@ struct GameVar {
     Field field;
 };
 
+extern GameVar gameVar;
+
 #endif

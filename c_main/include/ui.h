@@ -37,12 +37,10 @@ struct UIMenu {
     Vector2 textQuit;
 };
 
-struct UI {
-    UITitle uiTitle;
-    UIFile uiFile;
-    UIField uiField;
-    UIMap uiMap;
-    UIMenu uiMenu;
-};
+extern UITitle uiTitle;
+extern UIFile uiFile;
+extern UIField uiField;
+extern UIMap uiMap;
+extern UIMenu uiMenu;
 
 #endif

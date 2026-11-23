@@ -16,13 +16,13 @@ void sceneFileUpdate(GameVar* gameVar) {
 
 void sceneFileRender(GameVar* gameVar) {
     SceneFileVar* sceneVar = &gameVar->sceneFileVar;
-    drawText("Select File", ui.uiFile.textTitle, 20, BLACK);
+    drawText("Select File", uiFile.textTitle, 20, BLACK);
     for (int i = 0; i < 3; i++) {
-        drawRect(ui.uiFile.buttonFile[i], YELLOW);
+        drawRect(uiFile.buttonFile[i], YELLOW);
     }
-    drawRect(ui.uiFile.buttonFile[sceneVar->selected], PINK);
+    drawRect(uiFile.buttonFile[sceneVar->selected], PINK);
 
-    drawRect(ui.uiFile.buttonDelete, YELLOW);
+    drawRect(uiFile.buttonDelete, YELLOW);
 }
 
 void sceneFileKeyDown(GameVar* gameVar) {

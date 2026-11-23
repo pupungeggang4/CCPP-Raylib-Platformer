@@ -8,6 +8,8 @@ struct Asset {
     Texture2D texture[100];
 };
 
+extern Asset asset;
+
 void assetLoad();
 void assetDispose();
 

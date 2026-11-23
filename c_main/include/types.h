@@ -22,8 +22,4 @@ typedef struct Entity Entity;
 typedef struct Field Field;
 typedef struct GameVar GameVar;
 
-extern Asset asset;
-extern UI ui;
-extern GameVar gameVar;
-
 #endif
