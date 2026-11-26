@@ -2,6 +2,8 @@
 #include "asset.h"
 #include "game.h"
 #include "scene.h"
+#include "field/field.h"
+#include "field/fieldhandler.h"
 
 void gameInit(GameVar* gameVar) {
     float aspRatio = 0.75;
@@ -22,6 +24,7 @@ void gameInit(GameVar* gameVar) {
     Camera2D tempCamera = {0}; gameVar->camera = tempCamera;
 
     assetLoad();
+    fieldInit(gameVar, &gameVar->field);
     gameVar->scene = S_TITLE;
 }
 

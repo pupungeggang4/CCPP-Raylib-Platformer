@@ -10,9 +10,14 @@ struct TileMap {
 
 struct Entity {
     int valid;
+    int type;
+    Vector2 pos;
+    Vector2 size;
+    Vector2 vel;
 };
 
 struct Field {
+    Rectangle camera;
     TileMap tileMap;
     Entity entityList[1000];
     Entity player;

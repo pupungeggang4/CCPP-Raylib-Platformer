@@ -13,10 +13,12 @@ typedef struct UIField UIField;
 typedef struct UIFile UIFile;
 typedef struct UIMap UIMap;
 typedef struct UIMenu UIMenu;
+
 typedef struct SceneTitleVar SceneTitleVar;
 typedef struct SceneFileVar SceneFileVar;
 typedef struct SceneFieldVar SceneFieldVar;
 typedef struct SceneMenuVar SceneMenuVar;
+
 typedef struct TileMap TileMap;
 typedef struct Entity Entity;
 typedef struct Field Field;
