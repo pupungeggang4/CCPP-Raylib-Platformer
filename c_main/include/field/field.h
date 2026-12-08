@@ -19,7 +19,7 @@ struct Entity {
 struct Field {
     Rectangle camera;
     TileMap tileMap;
-    Entity entityList[1000];
+    Entity entityList[1024];
     Entity player;
 };
 
